@@ -1,6 +1,45 @@
 ---
 name: roblox
 description: הכל לסרטוני רובלוקס במקום אחד, בהובלת המדריך של "In this town" - רעיונות ויראליים, תסריטים עם טבלת שוטים, אבחון למה סרטונים נתקעים בצפיות (תקרת 30K), הוקים וצ'קליסט העלאה. Use whenever the user wants "In this town" shorts or Roblox story shorts, or whenever the user wants Roblox video ideas, scripts, hooks, titles or captions; asks why their videos stall at a view ceiling (~30K) or how to get more views on TikTok, YouTube Shorts or Reels; shares video stats or insights; or makes a Roblox / Roblox Studio video. Researches what is winning right now, filters outlier Roblox videos, breaks down the thinking behind their ideas, generates scored ready-to-film ideas built for Roblox Studio, and learns from the user's results. Always marks Roblox Studio videos as NOT AI.
+argument-hint: "[empty = do everything | your idea | stats | video link]"
+---
+
+# ▶ WHEN THE USER TYPES /roblox: DO EVERYTHING
+
+The user wants one tag in a new chat to do the whole job. **Don't ask questions before
+delivering.** Do the work first, then offer choices at the end. Read what came after `/roblox`:
+
+| After /roblox | What to do |
+|---|---|
+| **Nothing** (or "do everything") | **Full run** below, from research to a ready-to-film video. |
+| **An idea** ("in this town…", a premise) | Skip step 2. Freshness-check their idea, sharpen it, and do steps 4–9 for it. |
+| **Stats / screenshots / "why am I stuck"** | Run section B, give the top 3 fixes, then a full run that applies them. |
+| **A video link** | Analyse it (Higgsfield `video_analysis_create` if available; otherwise ask for a description), rebuild the creator's thinking (D1/D2), add what's new to H/H2, then a full run using that lesson. |
+| **"script for #2"** or similar | Steps 4–9 for that idea. |
+
+## Full run (in this order, all in one reply)
+1. **Trends (C):** quick searches for this week's top Roblox games and memes. If web search isn't
+   available (for example in a plain chat), use the trends in section I and say they may be dated.
+2. **Ideas (0.3):** read memory notes if available (`roblox-video-results`, `roblox-channel-profile`).
+   Brainstorm ~15 "In this town" ideas from H2 thinking moves plus this week's trends, freshness-check
+   them (search `"In this town" <premise>` if search works; never pitch section I's taken list),
+   score them (E), and **show the top 3 in one line each with the score**.
+3. **Pick #1** and say why in one line.
+4. **Script (0.4):** title and rule line, length and word count, "why it holds viewers", full narration
+   in 3–4 second lines, and the **shot table** (one row per cut, about 15–20 rows), plus the resolution check.
+5. **Build list for Roblox Studio (0.5 Path A):** sets to build or reuse, characters, props, special
+   effects or animations, and the camera angles to record.
+6. **Posting pack:** title, caption and 3–5 hashtags for Shorts, TikTok and Reels, plus a suggested pinned comment.
+7. **AI label: OFF (Not AI, made in Roblox Studio)** (rules in A).
+8. **Checklists:** 0.9 double-check and F upload checklist, short.
+9. **End with one short line:** "Want the script for #2 or #3, your own idea, or changes?"
+
+Narration language: English by default (the format is global). Explanations are in the user's
+language (usually Hebrew). If the user says Hebrew or another language, use it and remember it
+in `roblox-channel-profile`.
+After the run, add the 3 pitched ideas to section I's idea bank in memory (`roblox-video-results`
+or the channel profile) if memory tools are available.
+
 ---
 
 # Roblox videos: ideas, diagnosis and growth
