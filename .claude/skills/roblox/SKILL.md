@@ -1,5 +1,5 @@
 ---
-name: roblox-video-ideas
+name: roblox
 description: הכל לסרטוני רובלוקס במקום אחד, בהובלת המדריך של "In this town" - רעיונות ויראליים, תסריטים עם טבלת שוטים, אבחון למה סרטונים נתקעים בצפיות (תקרת 30K), הוקים וצ'קליסט העלאה. Use whenever the user wants "In this town" shorts or Roblox story shorts, or whenever the user wants Roblox video ideas, scripts, hooks, titles or captions; asks why their videos stall at a view ceiling (~30K) or how to get more views on TikTok, YouTube Shorts or Reels; shares video stats or insights; or makes a Roblox / Roblox Studio video. Researches what is winning right now, filters outlier Roblox videos, breaks down the thinking behind their ideas, generates scored ready-to-film ideas built for Roblox Studio, and learns from the user's results. Always marks Roblox Studio videos as NOT AI.
 ---
 
