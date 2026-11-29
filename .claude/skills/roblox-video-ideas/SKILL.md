@@ -1,12 +1,13 @@
 ---
 name: roblox-video-ideas
-description: הכל לסרטוני רובלוקס במקום אחד - רעיונות ויראליים, אבחון למה סרטונים נתקעים בצפיות (תקרת 30K), תסריטים, הוקים וצ'קליסט העלאה. Use whenever the user wants Roblox video ideas, scripts, hooks, titles or captions; asks why their videos stall at a view ceiling (~30K) or how to get more views on TikTok, YouTube Shorts or Reels; shares video stats or insights; or makes a Roblox / Roblox Studio video. Researches what is winning right now, filters outlier Roblox videos, breaks down the thinking behind their ideas, generates scored ready-to-film ideas built for Roblox Studio, and learns from the user's results. Always marks Roblox Studio videos as NOT AI.
+description: הכל לסרטוני רובלוקס במקום אחד, בהובלת המדריך של "In this town" - רעיונות ויראליים, תסריטים עם טבלת שוטים, אבחון למה סרטונים נתקעים בצפיות (תקרת 30K), הוקים וצ'קליסט העלאה. Use whenever the user wants "In this town" shorts or Roblox story shorts, or whenever the user wants Roblox video ideas, scripts, hooks, titles or captions; asks why their videos stall at a view ceiling (~30K) or how to get more views on TikTok, YouTube Shorts or Reels; shares video stats or insights; or makes a Roblox / Roblox Studio video. Researches what is winning right now, filters outlier Roblox videos, breaks down the thinking behind their ideas, generates scored ready-to-film ideas built for Roblox Studio, and learns from the user's results. Always marks Roblox Studio videos as NOT AI.
 ---
 
 # Roblox videos: ideas, diagnosis and growth
 
 One skill for everything about the user's Roblox videos:
 
+- **0. LEAD GUIDE (first priority)**: the "In this town" tutorial. Everything it says comes first.
 - **A. Always-on rules**: AI label, honesty.
 - **B. Diagnose**: why videos stop around 30K views, and how to fix it.
 - **C. Research**: find what's winning right now and filter for real outliers.
@@ -16,11 +17,113 @@ One skill for everything about the user's Roblox videos:
 - **G. Learning loop**: learn from the user's results.
 - **H. Pattern library** and **H2. Creator thinking moves**: how winning ideas are built and how creators arrive at them.
 - **I. Idea bank**: ideas already given or already used by others, so you don't repeat them.
-- **J. Format playbook: "In this town…"**: structure, pacing, visuals and lessons from a real breakdown.
 
 Reply in the user's language (usually Hebrew). Keep the output short and ready to film.
-Pick the parts the request needs: an ideas request runs C → D → E; "why am I stuck" runs B first;
-a finished video runs F.
+
+**Priority order (the user's instruction, 2026-11-29):** section 0 comes first. Where any later
+section disagrees with section 0 on format, workflow, ideas or scripts, **section 0 wins**.
+The only things above it are the truthfulness rules in A: labels must be true, and numbers
+must be marked unverified. Everything else follows the tutorial.
+
+Pick the parts the request needs: an ideas or script request runs 0 → (C → D → E as support);
+"why am I stuck" runs B, then applies 0; a finished video runs 0.9 (double-check) and F.
+
+---
+
+## 0. LEAD GUIDE (first priority): the "In this town" tutorial
+
+Source: a ~12-minute tutorial by a Roblox YouTuber, https://www.youtube.com/watch?v=OG0Ki3N0JKw,
+watched scene by scene (picture and sound, 33 scenes) on 2026-11-29. Follow everything below the way he does it.
+His money and view figures are his own claims and estimates, and the page he promotes runs ads.
+Quote them as "he says", never as facts.
+
+### 0.1 The format: always this structure
+1. **Rule (0–3s):** "In this town, <abnormal thing happens>." Spoken and written, over a wide
+   establishing shot of the town or school.
+2. **What it causes:** the rule's consequences in the town, escalating scene by scene.
+3. **Resolution:** the story **always comes full circle**, and the end resolves the rule.
+- **About 60 seconds**, about **265 words** of narration.
+- **Constant cuts every 3–4 seconds** (about 15–20 shots). Never hold a shot longer.
+- Full sound: narration, sound effects and cuts. **Never copyrighted music** (always say so
+  in the script). His remark that Shorts "won't get copyright struck" is not reliable, so ignore it.
+
+### 0.2 Visual language (from the example videos)
+- Blocky Roblox-style characters in familiar places: school front, classroom, locker hallway,
+  suburban street, house. Bright daylight, clear colours.
+- Change the angle on every cut: wide establishing → medium → medium close-up → close-up → POV / low angle.
+  Follow the same main character across locations.
+- **The consequence is physical and visible.** In his example a character is stuck waist-deep in
+  broken pavement, in the street, the classroom and the hallway. The joke works with the sound off.
+
+### 0.3 Ideas: his method
+- **The story is where most people fail.** The topic decides virality. His own test short kept
+  ~84% of viewers but didn't take off because it "needed a better topic".
+- **Never use a plain "give me 3 ideas" prompt.** An AI gives everyone the same ideas.
+- **Start with the user's own unique, genuinely interesting "what if" idea.** Then brainstorm it
+  together and explain how it works.
+- The idea step must: **read the user's notes and what the engine (or Studio set) can do →
+  brainstorm → score → check the idea hasn't been made already (search
+  `"In this town" <premise>`) → pitch the top 3.**
+- **Study competitors**: the big "In this town" channels, what topics win, and how often they post.
+- Ideas he showed are taken, so don't pitch them (list in section I).
+
+### 0.4 The script: what to deliver
+For every chosen idea, output it like his story engine does:
+1. **Title + rule line** ("In this town, …").
+2. **Length and word count** (target ~60s / ~265 words).
+3. **"Why this one should hold viewers"**: 2–3 lines.
+4. **Full narration**, split into lines of 3–4 seconds each.
+5. **Shot table**, one row per cut:
+
+| # | Time | Location | Shot type | Camera | What happens (action/animation) | Narration line | On-screen text | SFX |
+|---|---|---|---|---|---|---|---|---|
+
+6. **Resolution check**: does the last shot close the circle of the first?
+7. Tell the user they can and should edit the script themselves. His advice: a script you fix yourself beats the first draft.
+
+### 0.5 Production: two paths (he says both work)
+- **Path A, Roblox Studio (the user's way):** he says the engine can be swapped to Roblox Studio.
+  Build the town set once (school, hallway, street, house) and reuse it every episode. Record
+  every row of the shot table as its own short clip, edit with a cut every 3–4s, and add
+  narration and SFX. **AI label: OFF (Not AI, made in Roblox Studio).**
+- **Path B, his automated engine:** Claude Code desktop app in **Code mode** → new chat → choose
+  environment → **local**, pick a new folder → download the story-engine repo as a ZIP → drag it in
+  and type "begin the setup for this file and move it into the workspace". It installs Python, FFmpeg
+  and headless Blender plus a free Microsoft voice (ElevenLabs sounds better but is paid). It comes with
+  pre-built characters, and you can import your own. Blender renders the video automatically (about
+  15 minutes of setup, no code). If the user picks this path, the video is **AI-generated, not
+  "made in Roblox Studio"**: say so plainly and check each platform's AI-disclosure rules. Never mark it "Not AI".
+  He also showed a second, different engine (a plugin with "2D modern" and "2D vintage" styles), so
+  different engines give different results.
+
+### 0.6 Volume and testing
+- The big channel he studied uploads **several times a day**. Aim for a steady, high posting
+  rhythm the user can sustain.
+- **Try formats side by side** (his format, other creators' formats) and keep whichever gives the best results.
+
+### 0.7 Metrics he watches
+- **Swipe-through / "stayed to watch" rate** (he showed ~84% on a good one, and treats ~80% as strong).
+- **Retention**, **engaged views**, **subscribers gained per video**, and **RPM** (he says 18–43 cents
+  per 1,000 views in this niche, higher because the shorts are long and engaging). All unverified.
+- Read these in B (diagnosis) before changing anything.
+
+### 0.8 Earnings: how to talk about them
+He estimates $2,000–4,000 a month "at the low end", and says himself it's **not guaranteed** and
+depends on unique, interesting ideas. Repeat it only with that caveat.
+
+### 0.9 Double-check every video (his QA loop)
+Before calling a video done, check both **scenes and words**:
+- Objects "phasing in" or popping in the background, things not centred, text cut off, spelling on screen.
+- Every shot matches its row in the shot table, and the ending resolves the rule.
+- When the user finds a new kind of mistake, **add it to this checklist** ("from now on double-check X")
+  so the skill improves every round. His advice is that the more you tweak the skill, the better it gets.
+
+### 0.10 How he thought (D1 reconstruction)
+"I noticed one channel exploding with a repeatable format. I asked what makes these shorts win and
+whether one person can make them fast. The obvious video was 'look, AI makes Roblox videos', and that's
+everywhere. So I showed the money proof and the exact workflow, and admitted the weak spot: the story."
+→ Thinking move: **find a format that's exploding, work out why it wins, then beat it where
+everyone else is weak (original stories).**
 
 ---
 
@@ -165,6 +268,7 @@ Don't edit a winning video into a "new" one. Instead, **be the creator**:
 **Copy test:** put the new idea next to the video that inspired it. If a viewer would say
 "that's the same video", drop it. Only the way of thinking should match.
 
+For "In this town" shorts, follow 0.3 for ideas and deliver scripts in the 0.4 format.
 Generate about 15 raw ideas internally, score them, and show only the best 5–7.
 Check section I first so you don't repeat ideas, unless you're building a sequel.
 
@@ -194,6 +298,7 @@ End with which idea to film first, and why. Add the new ideas to section I (titl
 
 ## F. Upload checklist (per video)
 
+- [ ] Section 0.9 double-check done (scenes **and** words).
 - [ ] First 1–2 seconds work for someone who has never played the game.
 - [ ] No dead seconds. The payoff is at the end, and the ending loops or asks one question.
 - [ ] On-screen text in the first second. Captions for viewers watching on mute.
@@ -225,7 +330,7 @@ directional); **[heuristic]** = general short-form principle. Last reviewed: 202
 1. **Story over gameplay** [sourced]: gameplay is the backdrop and a narrated story or mini-drama
    carries the video. *Why:* a curiosity gap ("how does it end?") holds retention, while gameplay
    alone only interests players. *Studio:* build the exact set the story needs.
-2. **"In this town…" (one absurd rule)** [sourced, full breakdown in section J]: open with the rule,
+2. **"In this town…" (one absurd rule)** [sourced, full playbook in section 0]: open with the rule,
    show the chaos it causes, resolve it at the end (full circle). *Why:* understood in one line
    (cold-viewer friendly), and the viewer stays to see how it resolves.
 3. **Meme remake within days** [sourced]: recreate a fresh meme or sound with Roblox characters.
@@ -275,10 +380,10 @@ Starting set [heuristic]; add moves extracted in D2 with date and source.
    Studio, the "secret" room.
 9. **Reject the first idea**: write down the obvious version, then ask "what would surprise me?".
    Make the second or third version.
-10. **Small sin, literal punishment** [sourced, J]: take a tiny everyday rule kids know
+10. **Small sin, literal punishment** [sourced, section 0]: take a tiny everyday rule kids know
     (spelling, sneaking a cookie, being last out of class) and attach an absurd, *visual*,
     literal consequence (turn into a bug, float away, locked in forever).
-11. **Your own spark beats the AI's first idea** [sourced, J]: ideas an AI gives on a plain
+11. **Your own spark beats the AI's first idea** [sourced, section 0]: ideas an AI gives on a plain
     "give me ideas" prompt repeat across everyone who asks. Start from the user's own life,
     jokes and observations, then use AI to sharpen, never to originate.
 
@@ -293,61 +398,6 @@ Starting set [heuristic]; add moves extracted in D2 with date and source.
 4. "They laughed at the noob, then found out he built the game": underdog twist, 9/12.
 5. "If 99 Nights in the Forest was realistic": realistic parody, horror, 9/12.
 
-**Already used by other creators (don't pitch; shown in the J source video, 2026-11):**
+**Already used by other creators (don't pitch; shown in the section 0 tutorial, 2026-11):**
 misspell a word → turn into a bug (spelling bee); last kid out gets locked in school forever;
 sneak a cookie before dinner → float away; someone says your name → you fall over.
-
----
-
-## J. Format playbook: "In this town…" shorts
-
-Source: a ~12-minute YouTube tutorial by a Roblox YouTuber
-(https://www.youtube.com/watch?v=OG0Ki3N0JKw), analysed scene by scene (picture + sound) on 2026-11-29.
-It teaches making these shorts with Claude Code + Blender. Revenue and view numbers in it are the
-creator's own claims and estimates, and the page it promotes runs ads: treat them as unverified.
-
-### Structure (as the creator describes it)
-1. **Rule (0–3s):** "In this town, <abnormal rule>." Spoken and on screen, over a wide establishing shot.
-2. **Consequences:** what the rule causes in the town, escalating scene by scene.
-3. **Resolution:** the story comes back full circle and the rule is resolved at the end.
-- **~60 seconds**, about **265 words** of narration (fast, about 4–5 words per second).
-- **A cut every 3–4 seconds** (about 15–20 shots), never a static shot.
-
-### Visual language seen in the example
-- Blocky Roblox-style characters in familiar places: school front, classroom, locker hallway,
-  suburban street, house.
-- Shot variety on every cut: wide establishing → medium → close-up → POV / low angle, with the
-  same character followed across locations.
-- The consequence is **physical and visible**: e.g. a character stuck waist-deep in broken pavement,
-  in a classroom, in the hallway. The viewer gets the joke with the sound off.
-- Bright daylight, clear colours, simple sets.
-
-### The creator's own lessons (his words, summarised)
-- **The story is where most people fail**, not the animation.
-- Plain AI idea prompts give **the same ideas to everyone**. Come up with your own unique,
-  genuinely interesting "what if" ideas, then work them through with AI. Study competitors.
-- His test upload had a very high "stayed to watch" rate (he showed ~84%) but "needed a better
-  topic". So the **topic decides virality**, and the format alone doesn't.
-
-### Creator thought process (reconstructed, D1)
-"I noticed a channel exploding with one repeatable format (spark). I asked: what makes these
-specific shorts win, and can one person make them fast? (question). The obvious video was 'look,
-AI makes Roblox videos', which is everywhere (rejected). So I showed the money proof, the exact
-workflow and free tools, and admitted the weak spot, the story (twist). Long tutorial, screen
-recordings, a 'hype this video' ask early (execution)."
-→ Thinking move for the user: **find a format that's exploding, figure out what makes it win,
-then beat it where everyone else is weak (here: original stories).**
-
-### How to use it in Roblox Studio (the user's way)
-- Build the town once (school, hallway, street, house) and reuse it in every episode. Only the
-  rule and the props change.
-- Record many short angles per scene so you can cut every 3–4 seconds.
-- Write the rule from the user's own spark (H2 moves 10 and 11), then do a freshness check:
-  search `"In this town" <premise>` and drop it if it already exists.
-
-### AI label for this format
-- Footage built and recorded in **Roblox Studio** → **AI label: OFF (Not AI, made in Roblox Studio)**.
-- The tutorial's own pipeline is different: Claude writes the script and Blender renders it
-  automatically, with a free computer voice (or ElevenLabs). If the user uses that pipeline, an
-  AI-written script, or an AI voice, it is **not** "made in Roblox Studio". Tell the user, and check
-  each platform's current AI-disclosure rules for those parts before setting the label.
