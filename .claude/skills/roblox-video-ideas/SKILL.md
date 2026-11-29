@@ -10,11 +10,11 @@ One skill for everything about the user's Roblox videos:
 - **A. Always-on rules**: AI label, honesty.
 - **B. Diagnose**: why videos stop around 30K views, and how to fix it.
 - **C. Research**: find what's winning right now and filter for real outliers.
-- **D. Break down**: extract the thinking behind winning ideas.
+- **D. Think like the creator**: rebuild how the creators of winning videos thought, not what their video looks like.
 - **E. Generate**: score ideas and write ready-to-film scripts.
 - **F. Upload checklist**.
 - **G. Learning loop**: learn from the user's results.
-- **H. Pattern library**: 13 idea patterns and why they work.
+- **H. Pattern library** and **H2. Creator thinking moves**: how winning ideas are built and how creators arrive at them.
 - **I. Idea bank**: ideas already given, so you don't repeat them.
 
 Reply in the user's language (usually Hebrew). Keep the output short and ready to film.
@@ -100,9 +100,41 @@ Collect 5–10 winners. If numbers can't be verified, say so and mark them "repo
 
 ---
 
-## D. Break down the idea, not the video
+## D. Think like the creator, not like a copier
 
-For each winner, fill in the "idea DNA" (one line each):
+This is the heart of the skill. The goal is **not** to copy what a winning video looks like.
+The goal is to rebuild **how its creator thought**: what they noticed, what question they asked,
+which obvious version they rejected, and why. Then run that same way of thinking on new sparks.
+
+### D1. Reconstruct the creator's thought process
+
+For each winner, write a short first-person monologue as if you were its creator
+(4–6 lines, your best reconstruction, marked as a guess):
+
+1. **The spark**: "I noticed…". A trend, a meme, a game mechanic, a shared frustration,
+   something from school or home, a comment.
+2. **The question I asked myself**: "What if…?", "What would happen if this went to the extreme?",
+   "What does every player feel but nobody shows?"
+3. **Who I made it for**: what that viewer already knows and feels.
+4. **The obvious version I rejected**: "The obvious video was ___. I didn't make it because
+   everyone had already seen it / it was boring to strangers."
+5. **The twist I chose instead**, and why it's stronger.
+6. **Execution choices**: why this first shot, this length, this ending.
+
+Example: "I noticed everyone in Brookhaven lies in roleplay (spark). I asked: what if lying had
+a visible price? (question). The obvious version was a 'liar gets caught' skit, but that's seen
+everywhere (rejected). So I made the lie physical: liars grow (twist). It's understood in one
+second, even without knowing the game (execution)."
+
+### D2. Extract the thinking move
+
+Boil the monologue down to one reusable **thinking move**: a sentence that says how to *create*
+an idea, not what the idea is. For example: "Take a behaviour everyone does in the game and give it a
+visible, absurd consequence." Add new moves to section H2.
+
+### D3. Viewer-side check (idea DNA)
+
+Then check why it worked for the viewer, one line each:
 | Field | Question |
 |---|---|
 | Core promise | What does the viewer expect to see, in one sentence? |
@@ -113,16 +145,24 @@ For each winner, fill in the "idea DNA" (one line each):
 | Trend fuel | Which current game, meme, sound or news does it ride? |
 | Structure | Hook → escalation → payoff → loop? Length? |
 
-Find the pattern shared by 2–3 winners. That pattern is the lesson, not any single video.
-Match it to section H, and add any new pattern you find there (with date and source).
+Find the thinking move and the pattern shared by 2–3 winners. That is the lesson, not any single video.
+Match it to sections H and H2, and add anything new there (with date and source).
 
 ---
 
-## E. Generate ideas
+## E. Generate ideas (by thinking like the creator)
 
-Combine **a proven pattern (H)** + **a trend from this week (C)** + **a Roblox Studio advantage**.
-Studio's advantage: the user controls the map, camera, characters and physics, so they can
-show scenarios that are impossible in normal gameplay. Lean on that.
+Don't edit a winning video into a "new" one. Instead, **be the creator**:
+1. Pick a thinking move from H2 (or a fresh one from D2).
+2. Feed it a **new spark**: a trend from this week (C), the user's own world (school, friends,
+   annoying things in games), comments on the user's videos.
+3. Walk through D1 for your own idea: what question you're asking, which obvious version you
+   reject, and which twist you choose.
+4. Use Studio's advantage: the user controls the map, camera, characters and physics, so they can
+   show scenarios that are impossible in normal gameplay.
+
+**Copy test:** put the new idea next to the video that inspired it. If a viewer would say
+"that's the same video", drop it. Only the way of thinking should match.
 
 Generate about 15 raw ideas internally, score them, and show only the best 5–7.
 Check section I first so you don't repeat ideas, unless you're building a sequel.
@@ -214,6 +254,26 @@ directional); **[heuristic]** = general short-form principle. Last reviewed: 202
 
 **Length:** the reported short-form sweet spot is 20–45 seconds. Some story channels run 2.5–3
 minutes. Test by platform.
+
+## H2. Creator thinking moves
+
+How successful creators *arrive* at ideas. Each move turns a spark into an idea.
+Starting set [heuristic]; add moves extracted in D2 with date and source.
+
+1. **Make a behaviour visible**: take something everyone does in the game (lying, stealing,
+   grinding) and give it a visible, absurd consequence.
+2. **Push it to the extreme**: "What happens at 100× / at night 99 / with 1,000 players?"
+3. **Dramatise the shared pain**: find what all players hate (lag, scammers, the
+   noob teammate) and turn it into a story where the viewer feels seen.
+4. **Move real life into Roblox**: a familiar real situation (school, parents, a job
+   interview) with Roblox logic.
+5. **Flip the roles**: the noob is the boss, the villain is right, the NPC fights back.
+6. **Hijack the moment**: what is everyone talking about this week, and what angle on it has nobody made yet?
+7. **Make the viewer a player**: "Would you survive?", "Which door?". The viewer takes part, not just watches.
+8. **Show what normally can't be seen**: behind the scenes, the inside of the game, the build in
+   Studio, the "secret" room.
+9. **Reject the first idea**: write down the obvious version, then ask "what would surprise me?".
+   Make the second or third version.
 
 ---
 
